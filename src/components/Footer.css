@@ -1,0 +1,186 @@
+.footer {
+    background-color: var(--bg-primary);
+    border-top: 1px solid var(--border-light);
+    padding-bottom: var(--space-md);
+    position: relative;
+    overflow: hidden;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: var(--space-xl);
+    margin-bottom: var(--space-xl);
+}
+
+.footer-cta h2 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.1;
+    margin-bottom: var(--space-md);
+    max-width: 800px;
+}
+
+.footer-desc {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    max-width: 500px;
+}
+
+/* Contact Form */
+.footer-contact {
+    flex: 1;
+    min-width: 320px;
+    max-width: 500px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.form-group {
+    position: relative;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--border-medium);
+    padding: 1rem 0;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--text-primary);
+    transition: border-color var(--transition-normal);
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-bottom-color: var(--text-primary);
+}
+
+.form-group label {
+    position: absolute;
+    top: 1rem;
+    left: 0;
+    color: var(--text-tertiary);
+    font-size: 1rem;
+    pointer-events: none;
+    transition: all var(--transition-fast);
+    opacity: 0;
+}
+
+/* Smooth Focus Animations (Float Label) */
+.form-group input:focus+label,
+.form-group textarea:focus+label,
+.form-group input:not(:placeholder-shown)+label,
+.form-group textarea:not(:placeholder-shown)+label {
+    top: -12px;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    opacity: 1;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--text-tertiary);
+    transition: opacity var(--transition-fast);
+}
+
+.form-group input:focus::placeholder,
+.form-group textarea:focus::placeholder {
+    opacity: 0;
+}
+
+.submit-btn {
+    align-self: flex-start;
+    margin-top: var(--space-sm);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-middle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-lg);
+    flex-wrap: wrap;
+    gap: var(--space-md);
+    width: 100%;
+}
+
+.footer-heading {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-sm);
+    color: var(--text-primary);
+}
+
+.social-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.125rem;
+    color: var(--text-secondary);
+    transition: all var(--transition-fast);
+    padding: 4px 0;
+}
+
+.social-link:hover {
+    color: var(--text-primary);
+    transform: translateX(4px);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--border-light);
+    font-size: 0.9375rem;
+    color: var(--text-tertiary);
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.footer-back-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    cursor: none;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: color var(--transition-fast);
+}
+
+.footer-back-top:hover {
+    color: var(--text-primary);
+}
+
+.back-top-icon {
+    transition: transform var(--transition-fast);
+}
+
+.footer-back-top:hover .back-top-icon {
+    transform: translate(2px, -2px);
+}
+
+@media (max-width: 768px) {
+    .footer-top {
+        flex-direction: column;
+        gap: var(--space-lg);
+    }
+}
